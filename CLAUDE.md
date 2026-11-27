@@ -126,7 +126,7 @@ Load with `python-dotenv` or `pydantic-settings` pointing at `~/agenty/secrets/.
 
 Target: MIKR.US VPS managed by Coolify (see `~/agenty/loaded-context/my_vps.md` for full infrastructure details).
 
-- **Coolify** at `https://dashboard.codewithpeter.com` — API token: `COOLIFY_TOKEN` in secrets
+- **Coolify** at `https://dashboard.atabuilderslab.pl` — API token: `COOLIFY_TOKEN` in secrets
 - **Routing**: Cloudflare Tunnel → Traefik → container; available subdomains under `*.codewithpeter.com`
 - **Recommended pack**: `dockerfile` — nixpacks and `static` pack have known issues on this server
 - Deployment pattern: `POST /applications/dockerfile` → set env vars → `GET /deploy?uuid=...` → poll until finished (see `~/agenty/loaded-context/coolify_api.md`)
